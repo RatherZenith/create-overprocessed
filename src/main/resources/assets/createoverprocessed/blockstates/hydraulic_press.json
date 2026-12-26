@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "createoverprocessed:block/hydraulic_press/block", "y": 270 },
+    "facing=east": { "model": "createoverprocessed:block/hydraulic_press/block" },
+    "facing=south": { "model": "createoverprocessed:block/hydraulic_press/block", "y": 90 },
+    "facing=west": { "model": "createoverprocessed:block/hydraulic_press/block", "y": 180 }
+  }
+}

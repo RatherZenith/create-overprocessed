@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "canal=false,facing=south": { "model": "createoverprocessed:block/bathin/block" },
+    "canal=false,facing=west": { "model": "createoverprocessed:block/bathin/block", "y": 90 },
+    "canal=false,facing=north": { "model": "createoverprocessed:block/bathin/block", "y": 180 },
+    "canal=false,facing=east": { "model": "createoverprocessed:block/bathin/block", "y": 270 },
+    "canal=true,facing=south": { "model": "createoverprocessed:block/bathin/block_directional" },
+    "canal=true,facing=west": { "model": "createoverprocessed:block/bathin/block_directional", "y": 90 },
+    "canal=true,facing=north": { "model": "createoverprocessed:block/bathin/block_directional", "y": 180 },
+    "canal=true,facing=east": { "model": "createoverprocessed:block/bathin/block_directional", "y": 270 }
+  }
+}

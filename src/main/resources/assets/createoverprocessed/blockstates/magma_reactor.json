@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "blaze=none": { "model": "createoverprocessed:block/magma_reactor/block" },
+    "blaze=smouldering": { "model": "createoverprocessed:block/magma_reactor/block" },
+    "blaze=fading": { "model": "createoverprocessed:block/magma_reactor/block" },
+    "blaze=kindled": { "model": "createoverprocessed:block/magma_reactor/block" },
+    "blaze=seething": { "model": "createoverprocessed:block/magma_reactor/block" }
+  }
+}

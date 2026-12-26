@@ -1,0 +1,30 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:infested_stone"
+  },
+  "loops": 5000000,
+  "results": [
+    {
+      "item": "minecraft:stone"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "minecraft:infested_stone"
+        }
+      ],
+      "results": [
+        {
+          "item": "minecraft:infested_stone"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "minecraft:infested_stone"
+  }
+}

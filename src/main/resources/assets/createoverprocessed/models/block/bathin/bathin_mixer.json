@@ -1,0 +1,57 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"render_type": "minecraft:cutout",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "createoverprocessed:block/bathin/bathin_mixer",
+		"particle": "createoverprocessed:block/bathin/bathin_mixer"
+	},
+	"elements": [
+		{
+			"from": [2, 8, 2.5],
+			"to": [14, 8, 13.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2.5, 6, 2.5]},
+			"faces": {
+				"up": {"uv": [0, 0, 6, 5], "texture": "#0"},
+				"down": {"uv": [0, 0, 6, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2, 2.5, 8],
+			"to": [14, 13.5, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2.5, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 6, 5], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [0, 0, 6, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2, 2.5, 8],
+			"to": [14, 13.5, 8],
+			"rotation": {"angle": 45, "axis": "x", "origin": [2.5, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 6, 5], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [0, 0, 6, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2, 8, 2.5],
+			"to": [14, 8, 13.5],
+			"rotation": {"angle": 45, "axis": "x", "origin": [2.5, 8, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 6, 5], "texture": "#0"},
+				"down": {"uv": [0, 0, 6, 5], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "mixer",
+			"origin": [2.5, 6, 2.5],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

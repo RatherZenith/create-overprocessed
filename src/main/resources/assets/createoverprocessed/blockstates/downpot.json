@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "powered=false": { "model": "createoverprocessed:block/downpot/block" },
+    "powered=true": { "model": "createoverprocessed:block/downpot/block_powered" }
+  }
+}

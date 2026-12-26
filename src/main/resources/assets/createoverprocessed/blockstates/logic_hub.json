@@ -1,0 +1,244 @@
+{
+    "multipart":  [
+                      {
+                          "when":  {
+                                       "face_north":  "none"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/none_north"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_north":  "input"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_north"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_north":  "input_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_powered_north"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_north":  "output"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_north"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_north":  "output_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_powered_north"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_south":  "none"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/none_south"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_south":  "input"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_south"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_south":  "input_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_powered_south"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_south":  "output"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_south"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_south":  "output_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_powered_south"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_east":  "none"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/none_east"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_east":  "input"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_east"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_east":  "input_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_powered_east"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_east":  "output"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_east"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_east":  "output_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_powered_east"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_west":  "none"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/none_west"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_west":  "input"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_west"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_west":  "input_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_powered_west"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_west":  "output"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_west"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_west":  "output_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_powered_west"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_up":  "none"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/none_up"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_up":  "input"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_up"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_up":  "input_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_powered_up"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_up":  "output"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_up"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_up":  "output_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_powered_up"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_down":  "none"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/none_down"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_down":  "input"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_down"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_down":  "input_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/input_powered_down"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_down":  "output"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_down"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "face_down":  "output_powered"
+                                   },
+                          "apply":  {
+                                        "model":  "createoverprocessed:block/logic_hub/output_powered_down"
+                                    }
+                      }
+                  ]
+}

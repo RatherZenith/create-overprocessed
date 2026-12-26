@@ -1,0 +1,134 @@
+{
+	"format_version": "26.3",
+	"credit": "Model generated using MrCrayfish's Model Creator (https://mrcrayfish.com/tools?id=mc)",
+	"render_type": "minecraft:cutout",
+	"texture_size": [64, 64],
+	"textures": {
+		"2": "createoverprocessed:block/hydraulic_press/hypress_head"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [2.5, 0, 2.5],
+			"to": [13.5, 11, 13.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 0, 3]},
+			"faces": {
+				"north": {"uv": [0, 0, 2.75, 2.75], "texture": "#2"},
+				"east": {"uv": [0, 0, 2.75, 2.75], "texture": "#2"},
+				"south": {"uv": [0, 0, 2.75, 2.75], "texture": "#2"},
+				"west": {"uv": [0, 0, 2.75, 2.75], "texture": "#2"},
+				"up": {"uv": [2.75, 0, 5.5, 2.75], "texture": "#2"},
+				"down": {"uv": [5.5, 0, 8.25, 2.75], "texture": "#2"}
+			}
+		},
+		{
+			"from": [5, 11, 7],
+			"to": [5, 24, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 13, 9]},
+			"faces": {
+				"east": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"},
+				"west": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"}
+			}
+		},
+		{
+			"from": [7, 11, 5],
+			"to": [9, 24, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 13, 5]},
+			"faces": {
+				"north": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"},
+				"south": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"}
+			}
+		},
+		{
+			"from": [7, 11, 11],
+			"to": [9, 24, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 13, 11]},
+			"faces": {
+				"north": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"},
+				"south": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"}
+			}
+		},
+		{
+			"from": [11, 11, 7],
+			"to": [11, 24, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [9, 13, 9]},
+			"faces": {
+				"east": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"},
+				"west": {"uv": [2.25, 2.75, 2.75, 6], "texture": "#2"}
+			}
+		},
+		{
+			"from": [3, 11, 9],
+			"to": [7, 24, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 11, 10]},
+			"faces": {
+				"north": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"east": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"south": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"west": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"up": {"uv": [1, 2.75, 2, 3.75], "texture": "#2"}
+			}
+		},
+		{
+			"from": [9, 11, 3],
+			"to": [13, 24, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [9, 11, 4]},
+			"faces": {
+				"north": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"east": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"south": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"west": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"up": {"uv": [1, 2.75, 2, 3.75], "texture": "#2"}
+			}
+		},
+		{
+			"from": [9, 11, 9],
+			"to": [13, 24, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [9, 11, 10]},
+			"faces": {
+				"north": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"east": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"south": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"west": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"up": {"uv": [1, 2.75, 2, 3.75], "texture": "#2"}
+			}
+		},
+		{
+			"from": [3, 11, 3],
+			"to": [7, 24, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 11, 4]},
+			"faces": {
+				"north": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"east": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"south": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"west": {"uv": [0, 2.75, 1, 6], "texture": "#2"},
+				"up": {"uv": [1, 2.75, 2, 3.75], "texture": "#2"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "head",
+			"origin": [3, 11, 3],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				0,
+				{
+					"name": "stand",
+					"origin": [3, 13, 9],
+					"scope": 0,
+					"color": 0,
+					"children": [1, 2, 3, 4]
+				},
+				{
+					"name": "column",
+					"origin": [3, 11, 3],
+					"scope": 0,
+					"color": 0,
+					"children": [5, 6, 7, 8]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "createoverprocessed:block/logic_hub/blocktexture/none"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

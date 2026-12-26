@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "create:stock_ticker"
+    }
+  ],
+  "results": [
+    {
+      "item": "createoverprocessed:ticker_manual"
+    }
+  ],
+  "keepHeldItem": true
+}

@@ -1,0 +1,33 @@
+{
+    "parent":  "block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "cullface":  "north",
+                                                     "texture":  "#tex",
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                16
+                                                            ]
+                                                 }
+                                   },
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    0
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "particle":  "createoverprocessed:block/logic_hub/blocktexture/none",
+                     "tex":  "createoverprocessed:block/logic_hub/blocktexture/output"
+                 }
+}

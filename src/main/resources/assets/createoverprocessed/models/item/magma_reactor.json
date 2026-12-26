@@ -1,0 +1,50 @@
+{
+  "loader": "forge:obj",
+  "model": "createoverprocessed:models/block/magma_reactor/magma_reactor.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "emissive_ambient": true,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "magma_reactor": "createoverprocessed:block/magma_reactor",
+    "particle": "createoverprocessed:block/magma_reactor"
+  },
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [-2.83, 0.11, 0.06],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "fixed": {
+      "rotation": [90, 0, 0],
+      "translation": [1.6, -1.6, 0.1],
+      "scale": [0.2, 0.2, 0.2]
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [1.6, 0.1, 1.6],
+      "scale": [0.2, 0.2, 0.2]
+    },
+    "thirdperson_righthand": {
+      "rotation": [75, 45, 0],
+      "translation": [2.26, 0.03, 0.1],
+      "scale": [0.2, 0.2, 0.2]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [75, 45, 0],
+      "translation": [2.26, 0.03, 0.1],
+      "scale": [0.2, 0.2, 0.2]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 45, 0],
+      "translation": [2.26, 0.1, 0.0],
+      "scale": [0.2, 0.2, 0.2]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 225, 0],
+      "translation": [-2.26, 0.1, 0.0],
+      "scale": [0.2, 0.2, 0.2]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"2": "createoverprocessed:block/repackbridge",
+		"particle": "Desktop:block/industrial_iron_block"
+	},
+	"elements": [
+		{
+			"name": "host",
+			"from": [0, 0, 0],
+			"to": [16, 16, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 2]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#2"},
+				"east": {"uv": [2.75, 0, 4, 4], "texture": "#2"},
+				"south": {"uv": [0, 0, 4, 4], "texture": "#2"},
+				"west": {"uv": [0, 0, 1.25, 4], "texture": "#2"},
+				"up": {"uv": [0, 0, 4, 1.25], "texture": "#2"},
+				"down": {"uv": [0, 2.75, 4, 4], "texture": "#2"}
+			}
+		},
+		{
+			"name": "host",
+			"from": [0, 0, 11],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 13]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#2"},
+				"east": {"uv": [0, 0, 1.25, 4], "texture": "#2"},
+				"south": {"uv": [0, 0, 4, 4], "texture": "#2"},
+				"west": {"uv": [2.75, 0, 4, 4], "texture": "#2"},
+				"up": {"uv": [0, 2.75, 4, 4], "texture": "#2"},
+				"down": {"uv": [0, 0, 4, 1.25], "texture": "#2"}
+			}
+		},
+		{
+			"name": "bridge_s",
+			"from": [1, 1, 16],
+			"to": [15, 15, 28],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 18]},
+			"color": 5,
+			"faces": {
+				"north": {"uv": [0.25, 0.25, 3.75, 3.75], "texture": "#missing"},
+				"east": {"uv": [1, 0.25, 4, 3.75], "texture": "#missing"},
+				"south": {"uv": [0.25, 0.25, 3.75, 3.75], "texture": "#missing"},
+				"west": {"uv": [0, 0.25, 3, 3.75], "texture": "#missing"},
+				"up": {"uv": [0.25, 0, 3.75, 3], "texture": "#missing"},
+				"down": {"uv": [0.25, 1, 3.75, 4], "texture": "#missing"}
+			}
+		},
+		{
+			"name": "bridge_n",
+			"from": [1, 1, -14],
+			"to": [15, 15, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, -12]},
+			"color": 5,
+			"faces": {
+				"north": {"uv": [0.25, 0.25, 3.75, 3.75], "texture": "#missing"},
+				"east": {"uv": [0.5, 0.25, 4, 3.75], "texture": "#missing"},
+				"south": {"uv": [0.25, 0.25, 3.75, 3.75], "texture": "#missing"},
+				"west": {"uv": [0, 0.25, 3.5, 3.75], "texture": "#missing"},
+				"up": {"uv": [0.25, 0, 3.75, 3.5], "texture": "#missing"},
+				"down": {"uv": [0.25, 0.5, 3.75, 4], "texture": "#missing"}
+			}
+		},
+		{
+			"name": "interface_s",
+			"from": [0, 0, 28],
+			"to": [16, 16, 32],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 30]},
+			"color": 1,
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#missing"},
+				"east": {"uv": [0, 0, 1, 4], "texture": "#missing"},
+				"south": {"uv": [0, 0, 4, 4], "texture": "#missing"},
+				"west": {"uv": [0, 0, 1, 4], "texture": "#missing"},
+				"up": {"uv": [0, 0, 4, 1], "texture": "#missing"},
+				"down": {"uv": [0, 0, 4, 1], "texture": "#missing"}
+			}
+		},
+		{
+			"name": "interface_n",
+			"from": [0, 0, -16],
+			"to": [16, 16, -12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, -16]},
+			"color": 1,
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#missing"},
+				"east": {"uv": [0, 0, 1, 4], "texture": "#missing"},
+				"south": {"uv": [0, 0, 4, 4], "texture": "#missing"},
+				"west": {"uv": [0, 0, 1, 4], "texture": "#missing"},
+				"up": {"uv": [0, 0, 4, 1], "texture": "#missing"},
+				"down": {"uv": [0, 0, 4, 1], "texture": "#missing"}
+			}
+		}
+	]
+}
